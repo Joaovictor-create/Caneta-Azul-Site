@@ -11,32 +11,52 @@
       background-color: #f4f4f4;
       color: #333;
     }
+
+    /* Cabeçalho */
     header {
       background-color: #007BFF;
       color: white;
       padding: 20px;
       text-align: center;
     }
-    nav {
-      background: #0056b3;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
+
+    /* Banner */
+    .banner {
+      background: url('https://via.placeholder.com/1200x300') no-repeat center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       color: white;
-      margin: 0 15px;
-      text-decoration: none;
+      font-size: 2em;
       font-weight: bold;
     }
-    section {
-      padding: 20px;
-      max-width: 900px;
-      margin: auto;
+
+    /* Conteúdo em duas colunas */
+    .container {
+      display: flex;
+      max-width: 1000px;
+      margin: 20px auto;
+      gap: 20px;
+    }
+
+    .main-content {
+      flex: 2;
       background: white;
-      margin-top: 20px;
+      padding: 20px;
       border-radius: 10px;
       box-shadow: 0 0 10px rgba(0,0,0,0.1);
     }
+
+    .sidebar {
+      flex: 1;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    /* Rodapé */
     footer {
       text-align: center;
       padding: 15px;
@@ -44,39 +64,58 @@
       color: white;
       margin-top: 20px;
     }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
   </style>
 </head>
 <body>
 
-<header>
-  <h1>Caneta Azul</h1>
-  <p>O fenômeno viral da música brasileira</p>
-</header>
+  <!-- Cabeçalho -->
+  <header>
+    <h1>Caneta Azul</h1>
+    <p>O fenômeno viral da música brasileira</p>
+  </header>
 
-<nav>
-  <a href="#biografia">Biografia</a>
-  <a href="#carreira">Carreira</a>
-  <a href="#musica">Música</a>
-</nav>
+  <!-- Banner -->
+  <div class="banner">
+    Bem-vindo ao site oficial de fãs
+  </div>
 
-<section id="biografia">
-  <h2>Biografia</h2>
-  <p>Manoel Gomes, conhecido como "Caneta Azul", é um cantor brasileiro que ficou famoso após um vídeo viral cantando sua música "Caneta Azul".</p>
-</section>
+  <!-- Conteúdo -->
+  <div class="container">
 
-<section id="carreira">
-  <h2>Carreira</h2>
-  <p>Sua carreira começou de forma simples, mas ganhou destaque nacional através da internet. Após viralizar, ele participou de programas de TV e eventos por todo o Brasil.</p>
-</section>
+    <!-- Coluna principal -->
+    <div class="main-content">
+      <h2>Biografia</h2>
+      <p>Manoel Gomes, conhecido como "Caneta Azul", ficou famoso após viralizar na internet com sua música simples e cativante.</p>
 
-<section id="musica">
-  <h2>Música Caneta Azul</h2>
-  <p>A música "Caneta Azul" se tornou um meme nacional, sendo compartilhada em redes sociais e remixada por diversos artistas.</p>
-</section>
+      <h2>Carreira</h2>
+      <p>Após o sucesso, participou de programas de TV, eventos e ganhou reconhecimento nacional.</p>
 
-<footer>
-  <p>Site criado por fã | 2026</p>
-</footer>
+      <h2>Música</h2>
+      <p>A música "Caneta Azul" virou meme e ganhou diversas versões e remixes.</p>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h3>Curiosidades</h3>
+      <ul>
+        <li>Viralizou em 2019</li>
+        <li>Famoso nas redes sociais</li>
+        <li>Participou de programas de TV</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>Site criado por fã | 2026</p>
+  </footer>
 
 </body>
 </html>
